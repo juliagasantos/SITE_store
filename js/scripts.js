@@ -23,7 +23,7 @@ $.ajax({
         dados.forEach(categoria => {
  
             //botoes de genero
-            const item = `<li><a class="dropdown-item" href="produtos.html">${categoria.nome}</a></li>`;
+            const item = `<li><a class="dropdown-item" href="produtos.html?idCategoria=${categoria.id}">${categoria.nome}</a></li>`;
  
            menuCategorias.append(item);
         });
