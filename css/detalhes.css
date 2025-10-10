@@ -1,0 +1,33 @@
+/* Reset básico moderno */
+*,
+*::before,
+*::after {
+  font-family: "ABeeZee", sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  font-size: 1rem;
+  font-weight: lighter;
+  padding-left: 0;
+}
+
+
+body {}
+
+
+header {
+  nav.navbar {
+    .container {
+      display: flex;
+      justify-content: space-evenly;
+    }
+  }
+}
+
+
+main {}
+
+
+footer {}
